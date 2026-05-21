@@ -1,0 +1,50 @@
+/* Capa principal */
+.pokemon-card {
+    background-color: #f2f2f2;        /* gris clar */
+    border-radius: 15px;              /* cantonades arrodonides */
+    box-shadow: 0 4px 12px rgba(0,0,0,0.2); /* ombra */
+    padding: 20px;                    /* marge interior */
+    width: 300px;
+
+    /* Centrat horitzontal i vertical */
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+}
+
+/* Imatge */
+.pokemon-image {
+    max-width: 100%;                  /* ample màxim */
+    border-radius: 10px;              /* cantonades arrodonides */
+    margin-bottom: 15px;              /* separació del text */
+}
+
+/* Informació del Pokémon */
+.pokemon-info {
+    background-color: #c8f7c5;        /* verd clar */
+    border-radius: 10px;
+    padding: 15px;
+    margin-bottom: 10px;
+}
+
+/* Nom */
+.pokemon-name {
+    font-family: 'Trebuchet MS', sans-serif; /* lletra distintiva */
+    font-size: 1.6rem;
+    color: #2c3e50;                   /* contrast */
+    margin-bottom: 8px;
+}
+
+/* Tipus */
+.pokemon-type {
+    color: #27ae60;                   /* verd per a Planta */
+    font-weight: bold;
+    margin-bottom: 10px;
+}
+
+/* Descripció */
+.pokemon-description {
+    font-size: 0.9rem;                /* lletra més petita */
+    color: #7f8c8d;                   /* gris clar */
+}
